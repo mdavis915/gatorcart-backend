@@ -1,0 +1,17 @@
+{
+  "eggs": { "aldi": 2.89, "walmart": 3.12, "publix": 4.39, "unit": "dozen" },
+  "rice": { "aldi": 1.99, "walmart": 2.24, "publix": 3.49, "unit": "lb" },
+  "pasta": { "aldi": 1.29, "walmart": 1.48, "publix": 2.19, "unit": "lb" },
+  "chicken_breast": { "aldi": 3.99, "walmart": 4.28, "publix": 6.99, "unit": "lb" },
+  "olive_oil": { "aldi": 4.99, "walmart": 5.47, "publix": 7.99, "unit": "bottle" },
+  "bread": { "aldi": 1.99, "walmart": 2.44, "publix": 3.79, "unit": "loaf" },
+  "milk": { "aldi": 3.49, "walmart": 3.78, "publix": 4.59, "unit": "gallon" },
+  "bananas": { "aldi": 0.44, "walmart": 0.52, "publix": 0.69, "unit": "lb" },
+  "ground_beef": { "aldi": 4.49, "walmart": 4.97, "publix": 7.49, "unit": "lb" },
+  "cheddar_cheese": { "aldi": 2.99, "walmart": 3.47, "publix": 5.29, "unit": "8oz" },
+  "greek_yogurt": { "aldi": 3.49, "walmart": 3.97, "publix": 5.29, "unit": "32oz" },
+  "cottage_cheese": { "aldi": 2.79, "walmart": 3.18, "publix": 3.99, "unit": "24oz" },
+  "peanut_butter": { "aldi": 2.49, "walmart": 2.98, "publix": 4.19, "unit": "16oz" },
+  "graham_crackers": { "aldi": 1.89, "walmart": 2.24, "publix": 3.49, "unit": "14oz" },
+  "grapes": { "aldi": 2.99, "walmart": 3.48, "publix": 4.99, "unit": "lb" }
+}
